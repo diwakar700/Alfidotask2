@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Navigation Bar with Card Sections</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .navbar-custom {
+            background-color: #0A192F; 
+        }
+        .section {
+            padding: 60px 0;
+            text-align: center;
+        }
+        .home-section {
+            background-color: #f8f9fa;
+        }
+        .about-section {
+            background-color: #ffffff;
+        }
+        .services-section {
+            background-color: #f8f9fa;
+        }
+        .contact-section {
+            background-color: #ffffff;
+        }
+        .section-card {
+            max-width: 800px;
+            margin: 0 auto;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border: none;
+            border-radius: 10px;
+        }
+        .section-card .card-body {
+            padding: 2rem;
+        }
+        .section-paragraph {
+            font-size: 1.2rem;
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: auto;
+        }
+        .nav-link {
+            min-height: 44px; 
+            display: flex;
+            align-items: center;
+            padding: 0.75rem 1rem;
+        }
+        .navbar-toggler {
+            min-height: 44px;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+        <div class="container-fluid">
+            <a class="navbar-brand fs-3 fw-bold" href="#">Learning</a> 
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item ms-3"> 
+                        <a class="nav-link active fs-5" aria-current="page" href="#home">Home</a> 
+                    </li>
+                    <li class="nav-item ms-3"> 
+                        <a class="nav-link fs-5" href="#about">About</a> 
+                    </li>
+                    <li class="nav-item ms-3"> 
+                        <a class="nav-link fs-5" href="#services">Services</a> 
+                    </li>
+                    <li class="nav-item"> 
+                        <a class="nav-link fs-5" href="#contact">Contact</a> 
+                    </li>
+                    </ul>
+                  </div>
+                </div>
+              </nav>
+            <section id="home" class="home-section section">
+              <div class="container">
+           
+               <div class="section-card">
+            <div class="card-body">
+            <h1 class="display-4 fw-bold mb-4">Welcome to MyWebsite</h1>
+                <p class="section-paragraph">
+                        Welcome to our homepage! Here you'll find an overview of our latest projects, featured content, and a glimpse into what makes our website unique. Explore our dynamic and user-friendly interface designed to provide you with the best experience possible. Whether you're visiting for the first time or returning, we strive to deliver valuable insights and innovative solutions tailored to your needs.
+                  </p>
+                   </div>
+                 </div>
+                  </div>
+    </section>
+    <section id="about" class="about-section section">
+        <div class="container">
+         <div class="section-card">
+        <div class="card-body">
+        <h2 class="display-5 fw-bold mb-4">About Us</h2>
+         <p class="section-paragraph">
+              Learn more about our company, our mission, and the passionate team behind it. With years of expertise in innovative solutions, we are committed to delivering excellence and fostering long-term partnerships with our clients across various industries. Our journey began with a vision to transform ideas into reality, and today we continue to innovate and grow with every project.
+            </p>
+         </div>
+         </div>
+        </div>
+    </section>
+    <section id="services" class="services-section section">
+     <div class="container">
+        <div class="section-card">
+        <div class="card-body">
+         <h2 class="display-5 fw-bold mb-4">Our Services</h2>
+         <p class="section-paragraph">
+           Our comprehensive services are designed to meet all your needs. We offer professional solutions tailored to help your business grow and succeed in today's competitive market. With years of experience and a dedicated team, we ensure quality and reliability in every project we undertake, from concept to completion.
+            </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact-section section">
+    <div class="container">
+     <div class="section-card">
+     <div class="card-body">
+       <h2 class="display-5 fw-bold mb-4">Contact Us</h2>
+        <p class="section-paragraph">
+            if you have any question or need assistance , feel free to reach out to our support team you can contact us via email at abc@gmail.com.    
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
